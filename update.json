@@ -1,6 +1,6 @@
 {
-  "version":  "2.5.0",
-    "url":  "https://github.com/ziadeltaky/ziadex-pdf-editor/releases/download/v2.5.0/ZiadEX-PDF-Editor-Setup-2.5.0.exe",
-    "sha256":  "8ed1db2c87ccc2dbb12c9d670ac6c417a6ff352959c7b73da8e860fc66bbeec1",
-  "notes": "هناك تحديث جديد ...قم بالتحديث لتحصل علي احدث نسخة - ZiadEltaky زياد التقي"
+    "version":  "3.0.0",
+    "url":  "https://github.com/ziadeltaky/ziadex-pdf-editor/releases/download/v3.0.0/ZiadEX-PDF-Editor-Setup-3.0.0.exe",
+    "sha256":  "71684877a5bfec02ec0da589f666cfb262c6bd006f42c4ab537093936094ac5f",
+    "notes":  "إصدار جديد بالكامل: واجهة فاتحة هادئة وشعار جديد، ضغط PDF بمستويين مع عرض الحجم قبل الحفظ، تحرير صفحات أسهل، تعرّف أذكى على الحقول، وإصلاحات كثيرة في كل الأدوات."
 }
